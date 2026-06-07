@@ -1,0 +1,13 @@
+
+.app {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.mobile-layout, .desktop-layout {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f5f5f5;
+}
